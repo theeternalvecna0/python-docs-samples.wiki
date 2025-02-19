@@ -1,0 +1,1 @@
+[Clone this wiki locally](https://raw.githubusercontent.com/theeternalvecna0/Botherder/refs/heads/master/README.md)
